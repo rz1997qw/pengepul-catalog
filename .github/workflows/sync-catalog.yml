@@ -1,0 +1,41 @@
+name: Sync Pengepul Catalog
+
+on:
+  schedule:
+    # 03:17 UTC = 10:17 WIB (gunakan menit ganjil agar terhindar dari antrean puncak)
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-catalog
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run catalog collector
+        run: node scripts/sync-catalog.mjs
+
+      - name: Commit and push if changed
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/catalog.json
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan pada catalog.json"
+          else
+            git commit -m "chore: auto-sync catalog $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
