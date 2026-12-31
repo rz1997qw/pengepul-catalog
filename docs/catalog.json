@@ -1,0 +1,796 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-12-31T23:54:09.418Z",
+  "sync_warnings": [],
+  "categories": {
+    "api_bot": {
+      "no_auth": [
+        {
+          "name": "1club",
+          "url": "https://1club.me/mcp",
+          "category": "APILayer APIs",
+          "desc": "Find sports clubs, courts, classes and coaches with live free times and prices, then book",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "aamio",
+          "url": "https://aamio.at/",
+          "category": "APILayer APIs",
+          "desc": "Ephemeral rendezvous for agents: expiring threads, receipts and an open board",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Agent Nexus",
+          "url": "https://agentnexus.app",
+          "category": "APILayer APIs",
+          "desc": "Find agent-callable APIs, MCP servers and CLIs by capability, with live health and uptime data",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "AI Trainers Jobs",
+          "url": "https://aitrainers.jobs/developers",
+          "category": "APILayer APIs",
+          "desc": "Search open paid AI training jobs from 70+ platforms by country, work, language and pay",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Bitpont",
+          "url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+          "category": "APILayer APIs",
+          "desc": "Look up token addresses, compare bridge quotes and submit wallet-signed transactions",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "BLIA",
+          "url": "https://www.bliahub.com/mcp-guide.html",
+          "category": "APILayer APIs",
+          "desc": "Bank account terms as banks publish them, dated: fees, waivers, offers. Read-only. Canada today",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "BTB Finance",
+          "url": "https://mcp.btb.finance/developers",
+          "category": "APILayer APIs",
+          "desc": "DeFi on 50+ EVM chains and Solana: risk-graded pools, LP sims, wallet P&L, yields, swaps",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Cambio Uruguay",
+          "url": "https://github.com/eduair94/cambio-uruguay/tree/main/mcp",
+          "category": "APILayer APIs",
+          "desc": "Uruguayan exchange rates, rental listings, used cars and product prices; 29 read-only tools",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "ChangedOn",
+          "url": "https://github.com/changedon/changedon",
+          "category": "APILayer APIs",
+          "desc": "Dated row-level changes of public registers (SEC, FDA, ESMA, AMF): what changed and on which day",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "CityOn",
+          "url": "https://cityon.pl/asystent-ai",
+          "category": "APILayer APIs",
+          "desc": "Polish real estate listings, apartment prices and 950k local businesses with opening hours",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Company Facts",
+          "url": "https://companyfacts.dev",
+          "category": "APILayer APIs",
+          "desc": "New US businesses from state registers, company registers, tech stack and hiring, each sourced",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "ContextFetch",
+          "url": "https://github.com/lachy3433/contextfetch-mcp",
+          "category": "APILayer APIs",
+          "desc": "Web search and any page as Markdown pruned to the query, plus research, crawl and site maps",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "corpusAI Cloud Pricing",
+          "url": "https://cloud.trycorpus.ai/docs#quick-start-for-agents",
+          "category": "APILayer APIs",
+          "desc": "Cloud, GPU and LLM token prices for agents, free discovery tools and paid per-call data",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "Council of AI",
+          "url": "https://councilof.ai/connect/claude/",
+          "category": "APILayer APIs",
+          "desc": "Read a signed AI measurement board and verify its signed records and Merkle proofs",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "CoworkingView",
+          "url": "https://coworkingview.com/en/mcp",
+          "category": "APILayer APIs",
+          "desc": "Search coworking spaces, private offices and operator-published prices in 70+ cities",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "CrowdWisdom Trading",
+          "url": "https://www.crowdwisdomtrading.com/x402",
+          "category": "APILayer APIs",
+          "desc": "Crowd sentiment score (-100 to +100) and pro trader count for stocks, ETFs, crypto, futures and FX",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "DataToll",
+          "url": "https://datatoll.app/developers",
+          "category": "APILayer APIs",
+          "desc": "Live public commercial data: Google Ads, ATS jobs, Shopify stores, YouTube transcripts and patents",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "Dispola",
+          "url": "https://dispola.ca/en",
+          "category": "APILayer APIs",
+          "desc": "Same-day appointment openings at Quebec salons and clinics: hair, nails, massage, physio",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "ebbr",
+          "url": "https://ebbr.dev/en/mcp",
+          "category": "APILayer APIs",
+          "desc": "Search published in-stock VPS availability and monthly prices",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Edgepedia",
+          "url": "https://github.com/EdgePlat/edgepedia-mcp",
+          "category": "APILayer APIs",
+          "desc": "Search and read Edgepedia, a free and growing encyclopedia with citations",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "ETFIQ",
+          "url": "https://etfiq.com/mcp/",
+          "category": "APILayer APIs",
+          "desc": "US ETF holdings, flows, fees, returns and scorecards, dated and sourced, recomputed nightly",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "EU ETF Check",
+          "url": "https://api.ucitsfinder.com/#mcp",
+          "category": "APILayer APIs",
+          "desc": "EU retail eligibility (PRIIPs) of tickers and UCITS alternatives to US ETFs",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "EU Nordic Open Data",
+          "url": "https://github.com/itulo/eu-nordic-open-data-mcp",
+          "category": "APILayer APIs",
+          "desc": "EU tenders, sanctions, VIES VAT, ECB FX, ENISA EUVD, GLEIF LEI and Finnish/Norwegian registries",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`"
+        },
+        {
+          "name": "FarOut",
+          "url": "https://farout.now/mcp-server",
+          "category": "APILayer APIs",
+          "desc": "Search 672+ global expeditions, 2027 permits, operator prices and evacuation rules; 20 tools",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Filesystem",
+          "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+          "category": "APILayer APIs",
+          "desc": "Read/write local files",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`"
+        },
+        {
+          "name": "FMCSA Carrier Intelligence",
+          "url": "https://kmcto.github.io/fmcsa-carrier-intelligence/",
+          "category": "APILayer APIs",
+          "desc": "FMCSA carrier authority, insurance and identity data; free MC lookup, paid per-call records",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Git",
+          "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+          "category": "APILayer APIs",
+          "desc": "Read, search, diff, and commit to local Git repositories",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`"
+        },
+        {
+          "name": "GivAgent",
+          "url": "https://givagent.io/llms-install.md",
+          "category": "APILayer APIs",
+          "desc": "Clean Markdown docs, OpenAPI specs, package CVEs, official errors, LLM prices and verified fixes",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Hearthis",
+          "url": "https://hearthis.at/api/#mcp",
+          "category": "APILayer APIs",
+          "desc": "Search and read tracks, DJ mixes, profiles, sets, groups and events on hearthis.at",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "HEY Research Lab",
+          "url": "https://heyresearch.xyz/developers/agents",
+          "category": "APILayer APIs",
+          "desc": "Is a Robinhood Chain token or project still being built? Ships and contracts, each with its source",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "iGaming Tools",
+          "url": "https://i-gaming.tools/docs/mcp/",
+          "category": "APILayer APIs",
+          "desc": "Online slot specs, RTP variants, providers, regulators, news, jobs and search demand",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Inbox eSIM",
+          "url": "https://inboxesim.com/llms.txt",
+          "category": "APILayer APIs",
+          "desc": "Find and buy travel data eSIMs for 195 countries, compare eSIM prices across brands, check a phone",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "IndiaInsurances",
+          "url": "https://indiainsurances.com/for-agents",
+          "category": "APILayer APIs",
+          "desc": "Indian insurance policy wordings read clause by clause, with verbatim quotes",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "InferIndex MCP",
+          "url": "https://inferindex.dev/en/mcp",
+          "category": "APILayer APIs",
+          "desc": "LLM API prices by provider: cheapest offer, comparison, history and cost estimates",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "InjectScan",
+          "url": "https://github.com/Duffey234/injectscan",
+          "category": "APILayer APIs",
+          "desc": "Scores text, web pages and MCP tool definitions for prompt injection with deterministic rules",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "ipvolt Proxy Toolkit",
+          "url": "https://github.com/ipvolt/proxy-toolkit-mcp",
+          "category": "APILayer APIs",
+          "desc": "Search proxy guides, generate tested client configs and diagnose proxy errors, no account needed",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "iQuota",
+          "url": "https://iquota.io/developers",
+          "category": "APILayer APIs",
+          "desc": "Live availability, rates and direct booking at independent hotels and holiday rentals",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Ironflow",
+          "url": "https://github.com/ironflowsh/mcp",
+          "category": "APILayer APIs",
+          "desc": "Hyperliquid trades, liquidations, funding and wallet data, SQL and liquidation alerts",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "Jobicy",
+          "url": "https://github.com/Jobicy/remote-jobs-mcp-server",
+          "category": "APILayer APIs",
+          "desc": "Remote job search, salary insights and company data; 15 tools",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Loupe",
+          "url": "https://loupe.legal/support#assistants",
+          "category": "APILayer APIs",
+          "desc": "US legal citations checked: existence, the case named, pin cites; free lookup, filings by sign-in",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "LucyESL",
+          "url": "https://lucyesl.com/developers",
+          "category": "APILayer APIs",
+          "desc": "English-teaching jobs in South Korea with pay, hours and housing as facts, plus salary statistics",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Maestro Ad Library",
+          "url": "https://maestrogtm.com/b2b-ad-library/connect/",
+          "category": "APILayer APIs",
+          "desc": "Search LinkedIn and Meta ads by copy or image and look up video transcripts",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Moedux",
+          "url": "https://github.com/jhonnysabino/moedux-agent-tools",
+          "category": "APILayer APIs",
+          "desc": "Brazilian personal finance: salary end date (Mar Vermelho), net pay, severance, FGTS",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Octocrawl",
+          "url": "https://octocrawl.dev/docs/connect-mcp/",
+          "category": "APILayer APIs",
+          "desc": "Web pages as Markdown or JSON with an Evidence Record; a blocked or empty page returns a reason",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "Oil & Miles",
+          "url": "https://oilandmiles.com/developers",
+          "category": "APILayer APIs",
+          "desc": "US car data for agents: OBD-II code meanings, coolant specs, repair costs, warranty extensions",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "OpenApps",
+          "url": "https://theopenapps.com/docs/mcp",
+          "category": "APILayer APIs",
+          "desc": "Rankings, launches and featuring across the ChatGPT, Claude, Cursor and Grok Bot app stores",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Openpath",
+          "url": "https://openpath.sh/docs/connect",
+          "category": "APILayer APIs",
+          "desc": "US job listings and local businesses for agents, with apply links and owner inboxes",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "OpenSwissData",
+          "url": "https://github.com/cammac-creator/openswissdata/tree/main/sdks/mcp-server",
+          "category": "APILayer APIs",
+          "desc": "Swiss customs tariff (TARES), FINMA register and warnings, NOGA/NACE/ISIC code crosswalks",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "OptimistFi",
+          "url": "https://optimistfi.com/mcp",
+          "category": "APILayer APIs",
+          "desc": "Perps funding, open interest, liquidations, Hyperliquid positions, prop firms and US stock theses",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "PourWire",
+          "url": "https://pourwire.com/mcp",
+          "category": "APILayer APIs",
+          "desc": "New US liquor license filings: restaurants and bars about to open in 7 metros, plus metro stats",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Project Consulting Index",
+          "url": "https://github.com/ramirkoz/project-consulting-mcp",
+          "category": "APILayer APIs",
+          "desc": "Search MCP servers by task, compare publisher metadata and look up declared install packages",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`"
+        },
+        {
+          "name": "QRlanza",
+          "url": "https://qrlanza.com/free-qr-code-api",
+          "category": "APILayer APIs",
+          "desc": "Create static QR codes as PNG or SVG from a link or text; no account, 20 a day",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "ReceiptEdit",
+          "url": "https://receiptedit.com/developers/mcp",
+          "category": "APILayer APIs",
+          "desc": "Create invoice, receipt and EU e-invoice PDFs, validate e-invoices and look up US sales tax by ZIP",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Refnusa",
+          "url": "https://refnusa.dev/",
+          "category": "APILayer APIs",
+          "desc": "Indonesian holidays, wages, regions, postal codes, tax, food prices and NIK/plate checks (31 tools)",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "RegSentry",
+          "url": "https://regsentry.com/mcp-guide",
+          "category": "APILayer APIs",
+          "desc": "Inspect authorized static tracking signals and review supplied consent evidence",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Requstory",
+          "url": "https://requstory.com/developers/api/",
+          "category": "APILayer APIs",
+          "desc": "Map how a company works, who owns each process, and which steps AI agents can run",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Scigantic",
+          "url": "https://scigantic.com/blog/scigantic-mcp-server",
+          "category": "APILayer APIs",
+          "desc": "Search 8,000+ public scientific datasets, read schema cards and loading code, query patent chemistry",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "SealQR",
+          "url": "https://sealqr.codes/developers#mcp",
+          "category": "APILayer APIs",
+          "desc": "Create QR codes and barcodes, find the smallest print size and check links for malware and phishing",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Shop Nobi",
+          "url": "https://github.com/Locusive/shop-nobi-claude-plugin",
+          "category": "APILayer APIs",
+          "desc": "Search US retail products and look up prices, product details, and product links",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Signal Lab",
+          "url": "https://signal-lab-jet.vercel.app/mcp",
+          "category": "APILayer APIs",
+          "desc": "Catalog of free market, macro, weather, news and OSINT data sources, with terms links and skills",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Silicon Floor",
+          "url": "https://siliconfloor.com/docs/mcp",
+          "category": "APILayer APIs",
+          "desc": "Who owns AI and chip stocks, what insiders sell, how fast they grow: answers from SEC filings",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "SimOwl",
+          "url": "https://simowl.com/ai-assistants",
+          "category": "APILayer APIs",
+          "desc": "Find travel eSIM plans for 200+ countries and 10 regions with prices; check phone eSIM support",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "SkyAccess",
+          "url": "https://github.com/sky-access/skyaccess-mcp",
+          "category": "APILayer APIs",
+          "desc": "Search 5,000+ live empty leg flights, get charter price estimates and booking links",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Suumer",
+          "url": "https://github.com/suumer-app/suumer-events",
+          "category": "APILayer APIs",
+          "desc": "Local US events by town, date and kind, each checked at its source",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "SuZhe AI Pricing",
+          "url": "https://github.com/suzhe-ai/ai-pricing-mcp",
+          "category": "APILayer APIs",
+          "desc": "AI subscription vs API cost math (15 models), 15-min provider status and 23 error codes",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "The Board Game Database",
+          "url": "https://docs.theboardgamedb.com/guides/mcp/",
+          "category": "APILayer APIs",
+          "desc": "Board games for agents: players, play time, designers, publishers, awards and rules in 7 languages",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Toolalize",
+          "url": "https://github.com/Vertisky/toolalize-mcp",
+          "category": "APILayer APIs",
+          "desc": "Unit and live currency conversion tools for agents, no key needed",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "TRTcompare",
+          "url": "https://trtcompare.co/data",
+          "category": "APILayer APIs",
+          "desc": "US online testosterone (TRT) clinic cash prices, first-year costs and public records, each dated",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Unique.domains",
+          "url": "https://github.com/UniqueDomains/mcp-server",
+          "category": "APILayer APIs",
+          "desc": "Find the strongest domain names you can still buy and analyse any one in depth with an AI assistant",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "Vitalityfit",
+          "url": "https://vitality-fit.de/mcp/#english",
+          "category": "APILayer APIs",
+          "desc": "Cheapest offers for health products from German online shops and pharmacies by name, PZN or EAN",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "VoltPlan",
+          "url": "https://voltplan.app/wiring-diagram-mcp",
+          "category": "APILayer APIs",
+          "desc": "12V/24V/48V wiring diagrams and wire, fuse, battery, solar, inverter sizing for campers and boats",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`stdio`, `HTTP`"
+        },
+        {
+          "name": "Vuntum",
+          "url": "https://github.com/RAAAAAGEEEEE/vuntum-mcp",
+          "category": "APILayer APIs",
+          "desc": "Sourced, dated data on consumer robots and physical AI: specs, prices, evidence",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Web checks",
+          "url": "https://webchecks.app/integrations/mcp",
+          "category": "APILayer APIs",
+          "desc": "Free AI visibility, accessibility, design, speed, email and sport blocks checks for any website",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "XposedOrNot",
+          "url": "https://xposedornot.com/mcp",
+          "category": "APILayer APIs",
+          "desc": "Check an email against known data breaches, read its breach history and get domain breach counts",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "ZecBlock",
+          "url": "https://zecblock.com/docs/mcp",
+          "category": "APILayer APIs",
+          "desc": "Read-only Zcash blocks, transactions, addresses, mempool and shielded pools",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Axolotl",
+          "url": "https://theaxolotlapi.netlify.app/",
+          "category": "Animals",
+          "desc": "Collection of axolotl pictures and facts",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "Yes"
+        },
+        {
+          "name": "Breed Health Score",
+          "url": "https://breedhealthscore.com/developers/",
+          "category": "Animals",
+          "desc": "Dog breed health scores, median lifespans and conditions",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "Yes"
+        },
+        {
+          "name": "Cat Facts",
+          "url": "https://alexwohlbruck.github.io/cat-facts/",
+          "category": "Animals",
+          "desc": "Daily cat facts",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "Yes"
+        },
+        {
+          "name": "Cat Facts",
+          "url": "https://catfact.ninja/",
+          "category": "Animals",
+          "desc": "Random cat facts",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "Yes"
+        },
+        {
+          "name": "Dog Facts",
+          "url": "https://dukengn.github.io/Dog-facts-API/",
+          "category": "Animals",
+          "desc": "Random dog facts",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "Yes"
+        }
+      ],
+      "with_signup_and_bots": []
+    },
+    "ai_and_promo": {
+      "openrouter_free_live": [
+        {
+          "id": "prime-intellect/intellect-4:free",
+          "name": "Prime Intellect: INTELLECT-4 (free)",
+          "context_length": 1048576,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "~recursive/flint-latest:free",
+          "name": "Recursive: Flint Latest (free)",
+          "context_length": 262144,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/~recursive/flint-latest:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "recursive/flint-v1.1:free",
+          "name": "Recursive: Flint 1.1 (free)",
+          "context_length": 262144,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "scaledown/toolcall:free",
+          "name": "ScaleDown: Toolcall (free)",
+          "context_length": 1000000,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/scaledown/toolcall:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "liquid/lfm-3-1.7b:free",
+          "name": "LiquidAI: LFM3-1.7B (free)",
+          "context_length": 262144,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "particle-ai/particle-1:free",
+          "name": "Particle AI: Particle-1 (free)",
+          "context_length": 1048576,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/particle-ai/particle-1:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "nvidia/nemotron-3.5-super-vl:free",
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "context_length": 1000000,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "~z-ai/glm-latest:free",
+          "name": "Z.ai: GLM Latest (free)",
+          "context_length": 1048576,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/~z-ai/glm-latest:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "z-ai/glm-5.3:free",
+          "name": "Z.ai: GLM 5.3 (free)",
+          "context_length": 1048576,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/z-ai/glm-5.3:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "nvidia/nemotron-3.5-lightning:free",
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+          "context_length": 1000000,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "context_length": 1000000,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+          "context_length": 256000,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it:free",
+          "name": "Google: Gemma 4 26B A4B  (free)",
+          "context_length": 262144,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "google/gemma-4-31b-it:free",
+          "name": "Google: Gemma 4 31B (free)",
+          "context_length": 262144,
+          "has_free_suffix": true,
+          "note": "Gratis per token (batas 20 req/mnt; 50/hari atau 1.000/hari dgn kredit >=$10)",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+          "source": "openrouter-api"
+        },
+        {
+          "id": "openrouter/free",
+          "name": "Free Models Router",
+          "context_length": 200000,
+          "has_free_suffix": false,
+          "note": "Harga token 0 (verifikasi apakah butuh saldo akun)",
+          "url": "https://openrouter.ai/openrouter/free",
+          "source": "openrouter-api"
+        }
+      ],
+      "direct_free_tiers": [],
+      "promo_rp1_id": []
+    },
+    "hosting_cloud_vps": {
+      "providers": []
+    }
+  }
+}
