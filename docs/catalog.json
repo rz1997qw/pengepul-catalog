@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T11:10:44.440Z",
+  "updated_at": "2027-01-02T10:28:19.948Z",
   "sync_warnings": [],
   "categories": {
     "api_bot": {
@@ -150,6 +150,14 @@
           "https": "`HTTP`"
         },
         {
+          "name": "Dogoda",
+          "url": "https://dogoda.app/en/api#mcp",
+          "category": "APILayer APIs",
+          "desc": "Current weather, hourly and 10-day forecasts and place search for 2M+ places worldwide, read-only",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
           "name": "ebbr",
           "url": "https://ebbr.dev/en/mcp",
           "category": "APILayer APIs",
@@ -210,6 +218,14 @@
           "url": "https://kmcto.github.io/fmcsa-carrier-intelligence/",
           "category": "APILayer APIs",
           "desc": "FMCSA carrier authority, insurance and identity data; free MC lookup, paid per-call records",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
+          "name": "Folio",
+          "url": "https://folio.ordalie.com/agents",
+          "category": "APILayer APIs",
+          "desc": "Company lookup in public registers: SIREN, directors, filings, accounts, ownership, sanctions",
           "auth": "Tanpa Daftar (No Auth)",
           "https": "`HTTP`"
         },
@@ -534,6 +550,14 @@
           "https": "`HTTP`"
         },
         {
+          "name": "The Local Swell",
+          "url": "https://github.com/Velerian-Inc/the-local-swell-mcp",
+          "category": "APILayer APIs",
+          "desc": "Verified local events across 42 US & Gulf metros with weekend guides and nearby search",
+          "auth": "Tanpa Daftar (No Auth)",
+          "https": "`HTTP`"
+        },
+        {
           "name": "Toolalize",
           "url": "https://github.com/Vertisky/toolalize-mcp",
           "category": "APILayer APIs",
@@ -618,30 +642,6 @@
           "url": "https://breedhealthscore.com/developers/",
           "category": "Animals",
           "desc": "Dog breed health scores, median lifespans and conditions",
-          "auth": "Tanpa Daftar (No Auth)",
-          "https": "Yes"
-        },
-        {
-          "name": "Cat Facts",
-          "url": "https://alexwohlbruck.github.io/cat-facts/",
-          "category": "Animals",
-          "desc": "Daily cat facts",
-          "auth": "Tanpa Daftar (No Auth)",
-          "https": "Yes"
-        },
-        {
-          "name": "Cat Facts",
-          "url": "https://catfact.ninja/",
-          "category": "Animals",
-          "desc": "Random cat facts",
-          "auth": "Tanpa Daftar (No Auth)",
-          "https": "Yes"
-        },
-        {
-          "name": "Dog Facts",
-          "url": "https://dukengn.github.io/Dog-facts-API/",
-          "category": "Animals",
-          "desc": "Random dog facts",
           "auth": "Tanpa Daftar (No Auth)",
           "https": "Yes"
         }
